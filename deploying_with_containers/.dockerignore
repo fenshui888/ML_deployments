@@ -1,0 +1,10 @@
+jupyter-notebook
+*/env*
+*/venv*
+.circle*
+packages/regression_model
+*.env
+*.log
+.git
+.gitignore
+.tox
